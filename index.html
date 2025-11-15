@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjeta Flexbox</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            background-color: #ff7300;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            width: 320px;
+            background: #fff;
+            border-radius: 14px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            padding-bottom: 20px;
+        }
+
+        .card-img {
+            width: 100%;
+            height: auto;
+        }
+
+        .card-title {
+            margin: 15px;
+            text-align: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .card-text {
+            text-align: center;
+            margin: 0 20px 20px 20px;
+            color: #020202;
+        }
+
+        .card-btn {
+            margin: auto 20px 0 20px;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background-color: #0077ff;
+            color: rgb(255, 252, 252);
+            cursor: pointer;
+            font-size: 1rem;
+            transition: 0.2s ease;
+        }
+
+        .card-btn:hover {
+            background-color: #005fcc;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <img src="face_goku.png" alt="Goku" class="card-img">
+            <h2 class="card-title">Goku Tarjeta</h2>
+            <p class="card-text">Esta es una tarjeta persoanlizada de Goku usando flexbox, que te redirge a una página
+                especialmente de Dragon Ball.</p>
+            <a href="https://es.dragon-ball-official.com/" class="card-btn" target="_blank">Ver más</a>
+        </div>
+    </div>
+</body>
+
+</html>
